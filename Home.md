@@ -1,4 +1,8 @@
-Welcome I made this program as a practice excercise for my precalculus class as well as my structured programming class.
-It's based on JAVA and still a work in progress. I hope to have future updates if possible.
+# HEADER 1 Welcome These programs are a work in progress. Mostly based on JAVA  
+
+I made the matematicas program as a practice excercise for my precalculus class as well as my structured programming class.
+
+
+I hope to have future updates if possible.
 
 
